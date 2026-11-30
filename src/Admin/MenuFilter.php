@@ -135,6 +135,9 @@ final class MenuFilter {
 		);
 		// phpcs:enable
 
+		// WordPress schreibt Taxonomie-Slugs mit "&amp;", sonst hieße der Parameter "amp;post_type".
+		$slug = str_replace( '&amp;', '&', $slug );
+
 		if ( ! str_contains( $slug, '.php' ) ) {
 			// Plugin-Seite: admin.php?page=… oder parent.php?page=…
 			return isset( $query['page'] ) && $query['page'] === $slug;
