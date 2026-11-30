@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.4 – 2026-11-30
+
+- Behoben: Die Sperre für ausgeblendete Menüseiten griff bei Taxonomien wie Produktkategorien, Schlagwörtern oder Marken nicht. Diese Seiten ließen sich weiterhin direkt über die Adresse aufrufen. Wer dort arbeiten soll, braucht den Haken im Reiter „Menü“
+
 ## 1.6.3 – 2026-11-23
 
 - Neu: Anleitung im Reiter „Allgemein“, wie Redakteure die Elementor-Übermittlungen sehen (Berechtigung „manage_options“ im User Role Editor, Menüpunkte freigeben, Sperre aktiv lassen)
